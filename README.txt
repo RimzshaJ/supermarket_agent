@@ -1,6 +1,7 @@
 HCCDA-AI FINAL LAB 2 - CAMPUS MART ASSISTANT (45-60 minutes)
 ==============================================================
-
+Name  : RIMSHA JAVED
+Trade : HCCDA-AI-Morning Batch-2
 Build a small AI agent for a supermarket. It answers store-policy questions
 with RAG (search_policy) and stock/price questions with an MCP tool
 (check_stock). If neither tool has the answer, it says it does not know.
